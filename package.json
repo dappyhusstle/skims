@@ -1,0 +1,24 @@
+{
+  "name": "skims",
+  "version": "1.0.0",
+  "description": "SKIMS reward registration page with Vercel Web Analytics",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dappyhusstle/skims.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dappyhusstle/skims/issues"
+  },
+  "homepage": "https://github.com/dappyhusstle/skims#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
